@@ -3,6 +3,18 @@
 ## Projektübersicht
 HAMKAR ist ein simuliertes Unternehmensnetzwerk, das mit Cisco Packet Tracer entwickelt wurde. Das Projekt demonstriert eine sichere, redundante und skalierbare Netzwerkarchitektur.
 
+## Hauptfunktionen
+
+- **Hohe Verfügbarkeit:** Redundante Gateways mit HSRP.
+- **VLAN-Segmentierung:** Trennung verschiedener Abteilungen und Netzwerkdienste.
+- **Netzwerksicherheit:** Zugriffskontrolle durch ACLs und Port Security.
+- **Firewall-Schutz:** Cisco ASA Firewall mit NAT/PAT.
+- **Sichere Verwaltung:** SSH-Zugriff nur für autorisierte IT-Clients.
+- **Netzwerküberwachung:** SNMP Read-only-Abfragen.
+- **Zeitsynchronisierung:** Zentraler NTP-Dienst.
+- **DMZ-Schutz:** Kontrollierter externer Zugriff auf den Webserver.
+- **Link-Aggregation:** LACP EtherChannel zwischen den Core-Switches.
+
 ## Netzwerkkomponenten
 - Cisco 2911 Router (R1-HAMAKAR)
 - Zwei Cisco 3560 Layer-3-Core-Switches
