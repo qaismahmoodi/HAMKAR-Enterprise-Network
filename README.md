@@ -1,6 +1,5 @@
 # HAMKAR – Enterprise Network
-
-![HAMKAR Network Topology](01%20Topologie/00_HAMKAR_Network_Topology.png)
+![HAMKAR Network Topology](01_Topologie/00_HAMKAR_Network_Topology.png)
 ## Projektübersicht
 HAMKAR ist ein simuliertes Unternehmensnetzwerk, das mit Cisco Packet Tracer entwickelt wurde. Das Projekt demonstriert eine sichere, redundante und skalierbare Netzwerkarchitektur.
 
